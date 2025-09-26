@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Downloader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>YouTube Downloader</h1>
+            <p>Download video dan audio dari YouTube dengan mudah</p>
+        </header>
+
+        <main>
+            <div class="download-form">
+                <div class="input-group">
+                    <input type="url" id="urlInput" placeholder="Masukkan URL YouTube..." required>
+                    <button onclick="validateUrl()" id="downloadBtn">
+                        <span id="btnText">Download</span>
+                        <div id="loadingSpinner" class="spinner"></div>
+                    </button>
+                </div>
+
+                <div class="options">
+                    <div class="option-group">
+                        <label for="typeSelect">Tipe:</label>
+                        <select id="typeSelect">
+                            <option value="mp4">Video (MP4)</option>
+                            <option value="mp3">Audio (MP3)</option>
+                        </select>
+                    </div>
+
+                    <div class="option-group" id="qualityGroup">
+                        <label for="qualitySelect">Kualitas:</label>
+                        <select id="qualitySelect">
+                            <option value="144">144p</option>
+                            <option value="240">240p</option>
+                            <option value="360" selected>360p</option>
+                            <option value="480">480p</option>
+                            <option value="720">720p</option>
+                            <option value="1080">1080p</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div id="result" class="result-container"></div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 YouTube Downloader. Untuk penggunaan pribadi.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
